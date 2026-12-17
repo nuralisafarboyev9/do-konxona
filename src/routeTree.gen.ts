@@ -10,33 +10,53 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as SavatRouteImport } from './routes/savat'
+import { Route as MahsulotIdRouteImport } from './routes/mahsulot.$id'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SavatRoute = SavatRouteImport.update({
+  id: '/savat',
+  path: '/savat',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MahsulotIdRoute = MahsulotIdRouteImport.update({
+  id: '/mahsulot/$id',
+  path: '/mahsulot/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/savat': typeof SavatRoute
+  '/mahsulot/$id': typeof MahsulotIdRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/savat': typeof SavatRoute
+  '/mahsulot/$id': typeof MahsulotIdRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/savat': typeof SavatRoute
+  '/mahsulot/$id': typeof MahsulotIdRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths: '/' | '/savat' | '/mahsulot/$id'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to: '/' | '/savat' | '/mahsulot/$id'
+  id: '__root__' | '/' | '/savat' | '/mahsulot/$id'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  SavatRoute: typeof SavatRoute
+  MahsulotIdRoute: typeof MahsulotIdRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +68,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/savat': {
+      id: '/savat'
+      path: '/savat'
+      fullPath: '/savat'
+      preLoaderRoute: typeof SavatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mahsulot/$id': {
+      id: '/mahsulot/$id'
+      path: '/mahsulot/$id'
+      fullPath: '/mahsulot/$id'
+      preLoaderRoute: typeof MahsulotIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  SavatRoute: SavatRoute,
+  MahsulotIdRoute: MahsulotIdRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
