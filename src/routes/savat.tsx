@@ -6,9 +6,9 @@ import { formatPrice, getProduct } from "@/lib/products";
 export const Route = createFileRoute("/savat")({
   head: () => ({
     meta: [
-      { title: "Savat — Rasta" },
+      { title: "Savat — Do'konxona" },
       { name: "description", content: "Savatingizdagi mahsulotlar va umumiy summa." },
-      { property: "og:title", content: "Savat — Rasta" },
+      { property: "og:title", content: "Savat — Do'konxona" },
       { property: "og:description", content: "Savatingizdagi mahsulotlar va umumiy summa." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

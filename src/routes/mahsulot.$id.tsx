@@ -13,8 +13,8 @@ export const Route = createFileRoute("/mahsulot/$id")({
   },
   head: ({ loaderData }) => {
     const p = loaderData?.product;
-    if (!p) return { meta: [{ title: "Mahsulot topilmadi — Rasta" }, { name: "robots", content: "noindex" }] };
-    const title = `${p.name} — ${formatPrice(p.price)} | Rasta`;
+    if (!p) return { meta: [{ title: "Mahsulot topilmadi — Do'konxona" }, { name: "robots", content: "noindex" }] };
+    const title = `${p.name} — ${formatPrice(p.price)} | Do'konxona`;
     return {
       meta: [
         { title },

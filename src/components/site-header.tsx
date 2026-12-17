@@ -8,7 +8,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 border-b bg-background/85 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
         <Link to="/" className="font-display text-2xl font-extrabold tracking-tight text-primary">
-          rasta<span className="text-accent">.</span>
+          do'konxona<span className="text-accent">.</span>
         </Link>
         <Link
           to="/savat"

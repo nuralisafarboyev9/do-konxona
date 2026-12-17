@@ -84,11 +84,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Rasta — onlayn bozor" },
-      { name: "description", content: "Rasta — elektronika, kiyim, uy jihozlari va yana ko'p narsa bir joyda." },
+      { title: "Do'konxona — onlayn bozor" },
+      { name: "description", content: "Do'konxona — elektronika, kiyim, uy jihozlari va yana ko'p narsa bir joyda." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Rasta — onlayn bozor" },
-      { property: "og:description", content: "Rasta — elektronika, kiyim, uy jihozlari va yana ko'p narsa bir joyda." },
+      { property: "og:title", content: "Do'konxona — onlayn bozor" },
+      { property: "og:description", content: "Do'konxona — elektronika, kiyim, uy jihozlari va yana ko'p narsa bir joyda." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },
@@ -140,7 +140,7 @@ function RootComponent() {
             <Outlet />
           </main>
           <footer className="border-t py-8 text-center text-sm text-muted-foreground">
-            Rasta — o'quv loyihasi sifatida yaratilgan onlayn bozor.
+            Do'konxona — o'quv loyihasi sifatida yaratilgan onlayn bozor.
           </footer>
         </div>
         <Toaster position="bottom-center" />

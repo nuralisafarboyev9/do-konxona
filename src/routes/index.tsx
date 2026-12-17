@@ -14,13 +14,13 @@ export const Route = createFileRoute("/")({
   validateSearch: searchSchema,
   head: () => ({
     meta: [
-      { title: "Rasta — onlayn bozor: 100 dan ortiq mahsulot" },
+      { title: "Do'konxona — onlayn bozor: 100 dan ortiq mahsulot" },
       {
         name: "description",
         content:
           "Elektronika, kiyim, uy jihozlari, kitoblar, sport va oziq-ovqat — 10 ta bo'limda 100 ta mahsulot. Qidiring, saralang va savatga qo'shing.",
       },
-      { property: "og:title", content: "Rasta — onlayn bozor: 100 dan ortiq mahsulot" },
+      { property: "og:title", content: "Do'konxona — onlayn bozor: 100 dan ortiq mahsulot" },
       {
         property: "og:description",
         content: "10 ta bo'limda 100 ta mahsulot. Qidiring, saralang va savatga qo'shing.",
